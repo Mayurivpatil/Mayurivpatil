@@ -63,7 +63,7 @@
 ### 📈 GitHub Activity 
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mayurivpatil&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mayurivpatil&theme=tokyonight&show_icons=true&hide_border=true" alt="GitHub Stats" />
 </p>
 
 ---
