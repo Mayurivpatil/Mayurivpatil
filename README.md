@@ -63,7 +63,11 @@
 ### 📈 GitHub Activity 
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayurivpatil&theme=tokyonight" width="100%" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayurivpatil&theme=tokyonight"
+    alt="GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 ---
