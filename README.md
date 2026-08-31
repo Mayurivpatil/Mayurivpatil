@@ -58,16 +58,6 @@
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Mayurivpatil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
-### 📈 GitHub Activity 
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Mayurivpatil&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight"
-    alt="GitHub Activity"
-  />
-</p>
 
 ---
 
