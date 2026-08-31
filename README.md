@@ -64,8 +64,9 @@
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=Mayurivpatil&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayurivpatil&theme=tokyonight"
+    alt="GitHub Activity"
+    width="100%"
   />
 </p>
 
