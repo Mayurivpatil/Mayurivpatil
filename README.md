@@ -7,7 +7,7 @@
 
 - 🎓 Currently pursuing **Master of Computer Applications (MCA)** at **SNDT Women's University, Mumbai**
   
-- 🌱  Currently Learning **MERN Stack, DSA**
+- 🌱  Currently Learning **MERN Stack and DSA**
   
 - 💻 Passionate about **Full Stack Web Development**
   
