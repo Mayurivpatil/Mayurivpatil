@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mayuri Patil</h1>
 <h3 align="center">Aspiring Full Stack Developer | MCA Student</h3>
 
-<img align="right" alt="Girl Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" alt="Girl Coding" width="350" src="C:\Mayuri D drive\Downloads"/>
 
 ### 👩‍💻 About Me
 
