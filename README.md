@@ -4,7 +4,6 @@
 <img align="right"
      alt="Girl Coding"
      width="350"
-     margin-top="250"
      src="https://raw.githubusercontent.com/Mayurivpatil/Mayurivpatil/main/girl-coding.png"/>
 
 ### 👩‍💻 About Me
