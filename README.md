@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mayuri Patil</h1>
 <h3 align="center">Aspiring Full Stack Developer | MCA Student</h3>
 
-<img align="right" alt="Coding" width="350" src="[https://victorthemes.com/themes/fame/wp-content/uploads/2019/05/faq-image-1.png](https://easy-peasy.ai/ai-image-generator/images/cartoon-person-sitting-computer-sql-code)"/>
+<img align="right" alt="Coding" width="350" src="https://victorthemes.com/themes/fame/wp-content/uploads/2019/05/faq-image-1.png](https://easy-peasy.ai/ai-image-generator/images/cartoon-person-sitting-computer-sql-code"/>
 
 ### 👩‍💻 About Me
 
