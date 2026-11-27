@@ -4,7 +4,7 @@
 <img align="right"
      alt="Girl Coding"
      width="350"
-     src="https://raw.githubusercontent.com/Mayurivpatil/YOUR_REPOSITORY_NAME/main/images/girl-coding.png"/>
+     src="https://raw.githubusercontent.com/Mayurivpatil/Mayurivpatil/main/images/girl-coding.png"/>
 
 ### 👩‍💻 About Me
 
