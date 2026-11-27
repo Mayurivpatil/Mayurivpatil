@@ -1,7 +1,10 @@
 <h1 align="center">Hi 👋, I'm Mayuri Patil</h1>
 <h3 align="center">Aspiring Full Stack Developer | MCA Student</h3>
 
-<img align="right" alt="Girl Coding" width="350" src="./images/girl-coding.png"/>
+<img align="right"
+     alt="Girl Coding"
+     width="350"
+     src="https://raw.githubusercontent.com/Mayurivpatil/YOUR_REPOSITORY_NAME/main/images/girl-coding.png"/>
 
 ### 👩‍💻 About Me
 
